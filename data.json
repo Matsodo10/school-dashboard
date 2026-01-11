@@ -1,0 +1,14 @@
+{
+  "Mathematik": { "written": [], "oral": [] },
+  "Deutsch": { "written": [], "oral": [] },
+  "Latein": { "written": [], "oral": [] },
+  "Englisch": { "written": [], "oral": [] },
+  "Physik": { "written": [], "oral": [] },
+  "Chemie": { "written": [], "oral": [] },
+  "Politik/Wirtschaft": { "written": [], "oral": [] },
+  "Sport": { "written": [], "oral": [] },
+  "Religion": { "written": [], "oral": [] },
+  "Informatik": { "written": [], "oral": [] },
+  "Kunst": { "written": [], "oral": [] },
+  "Geschichte": { "written": [], "oral": [] }
+}

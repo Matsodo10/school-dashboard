@@ -1,0 +1,56 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    padding: 20px;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+.quick select, .quick input {
+    padding: 6px;
+    margin: 4px;
+}
+
+button {
+    padding: 6px 10px;
+}
+
+.subjects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.subject-card {
+    background: white;
+    padding: 12px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: black;
+}
+
+.subject-card:hover {
+    background: #eaeaea;
+}
+
+.result {
+    margin-top: 8px;
+    padding: 6px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.ok {
+    background: #c8f7c5;
+}
+
+.warning {
+    background: #fff3b0;
+}
+
+.critical {
+    background: #ffb3b3;
+}

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ subject }}</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<a href="/">⬅ Zurück</a>
+
+<h1>{{ subject }}</h1>
+
+<h3>✍️ Schriftlich</h3>
+<p>{{ data.written|join(", ") or "—" }}</p>
+
+<h3>🗣️ Mündlich</h3>
+<p>{{ data.oral|join(", ") or "—" }}</p>
+
+{% if grade %}
+<div class="result {{ status }}">
+    Gesamtnote: {{ grade }}
+</div>
+{% endif %}
+
+</body>
+</html>

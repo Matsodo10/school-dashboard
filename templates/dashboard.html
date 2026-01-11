@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Schul-Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>📊 Schul-Dashboard</h1>
+
+<h2>➕ Schnell Note eintragen</h2>
+<form method="post" class="quick">
+    <select name="subject">
+        {% for s in subjects %}
+            <option>{{ s }}</option>
+        {% endfor %}
+    </select>
+
+    <select name="kind">
+        <option value="written">Schriftlich</option>
+        <option value="oral">Mündlich</option>
+    </select>
+
+    <input name="note" placeholder="z.B. 3+, 2-, 3-4" required>
+    <button>Hinzufügen</button>
+</form>
+
+<h2>📚 Fächerübersicht</h2>
+
+<div class="subjects">
+{% for s in subjects %}
+    <a class="subject-card" href="/subject/{{ s }}">
+        <strong>{{ s }}</strong><br>
+
+        ✍️ {{ grades[s].written|length }} |
+        🗣️ {{ grades[s].oral|length }}
+
+        {% if s in results %}
+        <div class="result {{ results[s].status }}">
+            Ø {{ results[s].grade }}
+        </div>
+        {% endif %}
+    </a>
+{% endfor %}
+</div>
+
+</body>
+</html>
